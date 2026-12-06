@@ -2,6 +2,13 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-06
+
+- 新增：连接器（Mistral（Le Chat / API 免费档），写代码榜）[官方](https://mistral.ai/pricing)
+- 新增：Mistral Studio 访问（Mistral（Le Chat / API 免费档），写代码榜）[官方](https://mistral.ai/pricing)
+- 新增：bge-reranker-v2-m3 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：Enterprise plan（Figma 教育计划，学生榜）[官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education)
+
 ## 2026-12-04
 
 - 首次收录：共 98 条。
