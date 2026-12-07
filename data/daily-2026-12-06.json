@@ -5,7 +5,7 @@
  "boards": {
   "code": {
    "name": "写代码",
-   "count": 59,
+   "count": 60,
    "items": [
     {
      "rank": 1,
@@ -59,7 +59,7 @@
      "deadline": null,
      "status": "能领",
      "first_seen": "2026-11-22",
-     "verified": "2026-12-03",
+     "verified": "2026-12-06",
      "official_url": "https://education.github.com/pack",
      "page": "https://caomeihe.top/deals/github-student-pack"
     },
@@ -653,6 +653,20 @@
     },
     {
      "rank": 47,
+     "id": "875fa28d2bea1b2939ff",
+     "name": "bge-m3 免费调用",
+     "platform": "硅基流动",
+     "quota": "官方未写",
+     "threshold": null,
+     "deadline": null,
+     "status": "能领",
+     "first_seen": "2026-12-06",
+     "verified": "2026-12-06",
+     "official_url": "https://www.siliconflow.cn/pricing",
+     "page": "https://caomeihe.top/deals/875fa28d2bea1b2939ff"
+    },
+    {
+     "rank": 48,
      "id": "bcf385e56f58ddb9b9f0",
      "name": "bge-reranker-v2-m3 免费调用",
      "platform": "硅基流动",
@@ -666,7 +680,7 @@
      "page": "https://caomeihe.top/deals/bcf385e56f58ddb9b9f0"
     },
     {
-     "rank": 48,
+     "rank": 49,
      "id": "367399e3aac08b3e8ca9",
      "name": "项目可公开或私有",
      "platform": "Bolt",
@@ -680,7 +694,7 @@
      "page": "https://caomeihe.top/deals/367399e3aac08b3e8ca9"
     },
     {
-     "rank": 49,
+     "rank": 50,
      "id": "aaca3a26356c496cce9a",
      "name": "CPU Basic",
      "platform": "Hugging Face",
@@ -694,7 +708,7 @@
      "page": "https://caomeihe.top/deals/aaca3a26356c496cce9a"
     },
     {
-     "rank": 50,
+     "rank": 51,
      "id": "b749ca814f9d30c63e1d",
      "name": "ZeroGPU",
      "platform": "Hugging Face",
@@ -708,7 +722,7 @@
      "page": "https://caomeihe.top/deals/b749ca814f9d30c63e1d"
     },
     {
-     "rank": 51,
+     "rank": 52,
      "id": "61e91497d879e9de5828",
      "name": "CodeBuddy创建项目",
      "platform": "腾讯云代码助手 CodeBuddy（及 WorkBuddy）",
@@ -722,7 +736,7 @@
      "page": "https://caomeihe.top/deals/61e91497d879e9de5828"
     },
     {
-     "rank": 52,
+     "rank": 53,
      "id": "33a261f225e38fb35cbb",
      "name": "CodeBuddy自动任务",
      "platform": "腾讯云代码助手 CodeBuddy（及 WorkBuddy）",
@@ -736,7 +750,7 @@
      "page": "https://caomeihe.top/deals/33a261f225e38fb35cbb"
     },
     {
-     "rank": 53,
+     "rank": 54,
      "id": "9e9c69321b38a48e8c14",
      "name": "CodeBuddy项目协作",
      "platform": "腾讯云代码助手 CodeBuddy（及 WorkBuddy）",
@@ -750,7 +764,7 @@
      "page": "https://caomeihe.top/deals/9e9c69321b38a48e8c14"
     },
     {
-     "rank": 54,
+     "rank": 55,
      "id": "5707638c4eb388ff52c7",
      "name": "PaddleOCR-VL-1.5 免费调用",
      "platform": "硅基流动",
@@ -764,7 +778,7 @@
      "page": "https://caomeihe.top/deals/5707638c4eb388ff52c7"
     },
     {
-     "rank": 55,
+     "rank": 56,
      "id": "d70935d4e37c534da43a",
      "name": "GLM-Z1-9B-0414 免费调用",
      "platform": "硅基流动",
@@ -778,7 +792,7 @@
      "page": "https://caomeihe.top/deals/d70935d4e37c534da43a"
     },
     {
-     "rank": 56,
+     "rank": 57,
      "id": "d72d0ae5be372a0ef46f",
      "name": "Hunyuan-MT-7B 免费调用",
      "platform": "硅基流动",
@@ -792,7 +806,7 @@
      "page": "https://caomeihe.top/deals/d72d0ae5be372a0ef46f"
     },
     {
-     "rank": 57,
+     "rank": 58,
      "id": "7bf50c73979f4430cc01",
      "name": "lovable.app 域名",
      "platform": "Lovable",
@@ -806,7 +820,7 @@
      "page": "https://caomeihe.top/deals/7bf50c73979f4430cc01"
     },
     {
-     "rank": 58,
+     "rank": 59,
      "id": "5553109afb62cb742c6c",
      "name": "v0 access",
      "platform": "v0（Vercel）",
@@ -820,7 +834,7 @@
      "page": "https://caomeihe.top/deals/5553109afb62cb742c6c"
     },
     {
-     "rank": 59,
+     "rank": 60,
      "id": "b85e9668886542265194",
      "name": "Free inference",
      "platform": "NVIDIA build",
@@ -849,7 +863,7 @@
      "deadline": null,
      "status": "能领",
      "first_seen": "2026-11-22",
-     "verified": "2026-12-03",
+     "verified": "2026-12-06",
      "official_url": "https://education.github.com/pack",
      "page": "https://caomeihe.top/deals/github-student-pack"
     },
@@ -1121,7 +1135,7 @@
      "deadline": null,
      "status": "能领",
      "first_seen": "2026-11-25",
-     "verified": "2026-12-02",
+     "verified": "2026-12-06",
      "official_url": "https://www.krea.ai/pricing",
      "page": "https://caomeihe.top/deals/d3ea2daaa5c0275e2252"
     },

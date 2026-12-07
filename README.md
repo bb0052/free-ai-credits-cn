@@ -18,14 +18,14 @@
 
 ## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-06.json`）
 
-### 写代码榜（共 59 条）
+### 写代码榜（共 60 条）
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
 | 1 | OAuth认证免费额度 | 阿里云百炼 | 2000 次调用 | OAuth 认证 | 能领 | 2026-12-02 | [官方](https://help.aliyun.com/zh/model-studio/new-free-quota) · [详情](https://caomeihe.top/deals/065b47e9fdaf2b6ea367) |
 | 2 | Cloudflare Workers AI | Cloudflare | 每天 10,000 Neurons 免费，超出需升级付费计划 | 门槛：要 Cloudflare 账号 | 能领 | 2026-11-22 | [官方](https://developers.cloudflare.com/workers-ai/platform/pricing/) · [详情](https://caomeihe.top/deals/cloudflare-workers-ai) |
 | 3 | 阿里云秒悟 Meoo（AI 做应用） | 阿里云秒悟 | 新用户注册送 5,000 积分，每日登录再送 2,000 积分 | 门槛：国内手机号或阿里云账号注册，不用外卡 | 能领 | 2026-11-30 | [官方](https://www.aliyun.com/benefit/scene/meoo) · [详情](https://caomeihe.top/deals/meoo-free) |
-| 4 | GitHub 学生开发者包（Copilot 学生版） | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-03 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
+| 4 | GitHub 学生开发者包（Copilot 学生版） | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-06 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
 | 5 | Codex（ChatGPT 免费版自带） | OpenAI | ChatGPT 免费版含有限的 Codex，适合小的写代码任务；具体次数官方未写，用量看后台 | 门槛：用 ChatGPT 账号登录；桌面端可能要求验证手机号 | 能领 | 2026-11-23 | [官方](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [详情](https://caomeihe.top/deals/codex-free) |
 | 6 | Claude 免费版 | Claude | 每 5 小时、每周各有一份有限用量，具体数字官方未写；能写代码、跑代码、做 Artifacts；想在终端里写代码，升 Pro 就能用 Claude Code | 门槛：登录就能用，免费版不用信用卡 | 能领 | 2026-11-23 | [官方](https://claude.com/pricing) · [详情](https://caomeihe.top/deals/claude-free) |
 | 7 | Gemini API 免费档（Google AI Studio） | Google | AI Studio 的 Gemini API 有免费档，部分模型输入输出都免费；每分钟、每天的次数在 AI Studio 里看，文档未写具体数字 | 门槛：要 Google 账号，在 AI Studio 建项目；部分项目要验证 | 能领 | 2026-11-23 | [官方](https://aistudio.google.com/docs/pricing) · [详情](https://caomeihe.top/deals/gemini-api-free) |
@@ -42,7 +42,7 @@
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
-| 1 | GitHub 学生开发者包 | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-03 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
+| 1 | GitHub 学生开发者包 | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-06 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
 | 2 | JetBrains 学生包 | JetBrains | 选一个 IDE 免费用（IDEA、PyCharm、WebStorm 等） | 单个 IDE 官方页写无需学生验证 | 能领 | 2026-11-22 | [官方](https://www.jetbrains.com/academy/student-pack/) · [详情](https://caomeihe.top/deals/jetbrains-student) |
 | 3 | GitHub Copilot 学生版 | GitHub Copilot 免费版、学生版 | An allowance of GitHub AI Credits | verified students | 能领 | 2026-12-01 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/e8873cd98a2cdf581fb0) |
 | 4 | Zed 学生计划 | Zed | 认证大学生 Pro 免费 12 个月，每月 10 美元模型额度，无限编辑预测 | 门槛：在读大学生、满 18 岁、GitHub 账号验证 | 能领 | 2026-11-22 | [官方](https://zed.dev/education) · [详情](https://caomeihe.top/deals/zed-student) |
@@ -66,7 +66,7 @@
 | 5 | Runway 免费档 | Runway | 一次性 125 credits，不过期；按官方示例估算约 2 条 5 秒视频 | 截止 不过期 | 能领 | 2026-12-02 | [官方](https://runway.com/pricing) · [详情](https://caomeihe.top/deals/runway-free) |
 | 6 | LTX-2 19B 视频生成 | Krea | ~2 videos | 注册 | 能领 | 2026-12-06 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/cc2b755913098cd9f857) |
 | 7 | 每日计算单元 | Krea | 100 units | — | 能领 | 2026-12-06 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/6b3e22056e17971556b5) |
-| 8 | 图像模型访问 | Krea | ~5 images | — | 能领 | 2026-12-02 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/d3ea2daaa5c0275e2252) |
+| 8 | 图像模型访问 | Krea | ~5 images | — | 能领 | 2026-12-06 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/d3ea2daaa5c0275e2252) |
 | 9 | MiniMax H3 参考图免费额度 | Luma | first 5 | — | 能领 | 2026-12-01 | [官方](https://lumalabs.ai/pricing) · [详情](https://caomeihe.top/deals/46ce7913ea2836217732) |
 | 10 | MiniMax H3 Max 参考图免费额度 | Luma | 2–4 | — | 能领 | 2026-12-01 | [官方](https://lumalabs.ai/pricing) · [详情](https://caomeihe.top/deals/72e564c232877e12a860) |
 | 11 | Free plan credits | ElevenLabs | 10k credits per month | — | 能领 | 2026-12-02 | [官方](https://elevenlabs.io/pricing) · [详情](https://caomeihe.top/deals/6cc335bf3f04dc491632) |
