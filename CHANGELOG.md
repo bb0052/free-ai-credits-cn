@@ -2,6 +2,11 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-07
+
+- 新增：bge-large-en-v1.5 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：Figma Sites 发布（Figma 教育计划，学生榜）[官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education)
+
 ## 2026-12-06
 
 - 新增：连接器（Mistral（Le Chat / API 免费档），写代码榜）[官方](https://mistral.ai/pricing)
