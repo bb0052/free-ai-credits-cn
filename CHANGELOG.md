@@ -2,6 +2,12 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-08
+
+- 新增：bge-large-zh-v1.5 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：Xing4.1-Preview 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：Comfy Cloud 免费工作流运行时（Comfy Cloud，做图视频音频榜）[官方](https://www.comfy.org/cloud/pricing)
+
 ## 2026-12-07
 
 - 新增：bge-large-en-v1.5 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
