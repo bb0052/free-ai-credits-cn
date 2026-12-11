@@ -2,6 +2,14 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-10
+
+- 新增：Copilot Free AI Credits（GitHub Copilot 免费版、学生版，写代码榜）[官方](https://docs.github.com/en/copilot/get-started/plans)
+- 新增：XingChenGSR V1.0 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：新用户注册赠送额度（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 移出榜单：每日 Token 限额（Bolt）
+- 移出榜单：bge-large-zh-v1.5 免费调用（硅基流动）
+
 ## 2026-12-09
 
 - 新增：XingChenASR V3.2-Ultra 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
