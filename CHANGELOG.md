@@ -2,6 +2,10 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-11
+
+- 新增：Copilot Student AI Credits（GitHub Copilot 免费版、学生版，学生榜）[官方](https://docs.github.com/en/copilot/get-started/plans)
+
 ## 2026-12-10
 
 - 新增：Copilot Free AI Credits（GitHub Copilot 免费版、学生版，写代码榜）[官方](https://docs.github.com/en/copilot/get-started/plans)

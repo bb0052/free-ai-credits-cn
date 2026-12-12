@@ -1,6 +1,6 @@
 # 免费 AI 额度与福利数据（每日核验）
 
-每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-10。
+每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-11。
 
 > 名次按「草莓盒」公开规则排序，不是官方排名；具体额度、门槛、截止时间一律以官方页面为准。
 
@@ -16,9 +16,9 @@
 - [额度重置时间线（Codex / Claude Code / Grok / Antigravity）](https://caomeihe.top/radar/)
 - [今日一盒存档](https://caomeihe.top/daily/)
 
-## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-10.json`）
+## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-11.json`）
 
-### 写代码榜（共 65 条）
+### 写代码榜（共 66 条）
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
@@ -38,23 +38,24 @@
 | 14 | 腾讯云代码助手 CodeBuddy 体验版 | 腾讯 CodeBuddy | 每月 500 积分，补全 5,000 次（限免期无限次），Auto 模型调度 | 国内站，不用外卡 | 能领 | 2026-11-30 | [官方](https://www.codebuddy.cn/pricing) · [详情](https://caomeihe.top/deals/codebuddy-free) |
 | 15 | 华为云码道 CodeArts 体验版 | 华为云码道 | 免费，含码道代码智能体 Web 端（Beta）；代码托管 10G，流水线每月 1,800 分钟 | 华为云账号，不用外卡 | 能领 | 2026-11-22 | [官方](https://www.huaweicloud.com/product/codearts.html) · [详情](https://caomeihe.top/deals/codearts-trial) |
 
-### 学生榜（共 13 条）
+### 学生榜（共 14 条）
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
 | 1 | GitHub 学生开发者包 | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-10 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
 | 2 | JetBrains 学生包 | JetBrains | 选一个 IDE 免费用（IDEA、PyCharm、WebStorm 等） | 单个 IDE 官方页写无需学生验证 | 能领 | 2026-11-22 | [官方](https://www.jetbrains.com/academy/student-pack/) · [详情](https://caomeihe.top/deals/jetbrains-student) |
-| 3 | GitHub Copilot 学生版 | GitHub Copilot 免费版、学生版 | An allowance of GitHub AI Credits | verified students | 能领 | 2026-12-01 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/e8873cd98a2cdf581fb0) |
-| 4 | Zed 学生计划 | Zed | 认证大学生 Pro 免费 12 个月，每月 10 美元模型额度，无限编辑预测 | 门槛：在读大学生、满 18 岁、GitHub 账号验证 | 能领 | 2026-11-22 | [官方](https://zed.dev/education) · [详情](https://caomeihe.top/deals/zed-student) |
-| 5 | Gemini 学生优惠 | Google | Google AI Pro 学生版免费 12 个月：Gemini 用量是免费版的 4 倍，另含 5TB 存储 | 门槛：美国高校在读、满 18 岁，用个人谷歌账号做学生认证；有地区限制；截止 2026-12-31 | 能领 | 2026-11-23 | [官方](https://gemini.google/students/) · [详情](https://caomeihe.top/deals/gemini-student) |
-| 6 | 个人工作区访客 | Notion 教育计划 | Up to 100 guests per workspace | 符合个人 Education Plan 资格。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/6c688670e2c81a79634b) |
-| 7 | 个人工作区文件存储 | Notion 教育计划 | 10 GB of file storage | 符合个人 Education Plan 资格。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/e28e2c64e5f1811116a2) |
-| 8 | 30 天页面编辑历史 | Notion 教育计划 | 30 days | 高校学生或教师；需使用学校邮箱，且学校须获认可。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/e407ddfedd91aed88f77) |
-| 9 | Figma Sites 发布 | Figma 教育计划 | one Site file | eligible Education user | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/4bde1095d98960cdbd01) |
-| 10 | Site 发布 | Figma 教育计划 | one Site file | 符合条件的 Education 用户；仅限自己创建的 Site 文件 | 能领 | 2026-11-30 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/ad830db356053dd494b1) |
-| 11 | AI credits | Figma 教育计划 | 官方未写 | Education users | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/0f54bfd6ff56509a1e80) |
-| 12 | Professional plan | Figma 教育计划 | 官方未写 | 通过教育身份验证；高等教育需完成 SheerID 验证，bootcamp 学生由管理员代为验证 | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/9f92eeb6e13163b90c68) |
-| 13 | Enterprise plan | Figma 教育计划 | 官方未写 | K-12 students and educators；通过其学校或学区 | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/ce86d4f664a8e3204890) |
+| 3 | Copilot Student AI Credits | GitHub Copilot 免费版、学生版 | an allowance of GitHub AI Credits | 经验证的学生 | 能领 | 2026-12-10 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/2d10dba8b870c640aa2d) |
+| 4 | GitHub Copilot 学生版 | GitHub Copilot 免费版、学生版 | An allowance of GitHub AI Credits | verified students | 能领 | 2026-12-01 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/e8873cd98a2cdf581fb0) |
+| 5 | Zed 学生计划 | Zed | 认证大学生 Pro 免费 12 个月，每月 10 美元模型额度，无限编辑预测 | 门槛：在读大学生、满 18 岁、GitHub 账号验证 | 能领 | 2026-11-22 | [官方](https://zed.dev/education) · [详情](https://caomeihe.top/deals/zed-student) |
+| 6 | Gemini 学生优惠 | Google | Google AI Pro 学生版免费 12 个月：Gemini 用量是免费版的 4 倍，另含 5TB 存储 | 门槛：美国高校在读、满 18 岁，用个人谷歌账号做学生认证；有地区限制；截止 2026-12-31 | 能领 | 2026-11-23 | [官方](https://gemini.google/students/) · [详情](https://caomeihe.top/deals/gemini-student) |
+| 7 | 个人工作区访客 | Notion 教育计划 | Up to 100 guests per workspace | 符合个人 Education Plan 资格。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/6c688670e2c81a79634b) |
+| 8 | 个人工作区文件存储 | Notion 教育计划 | 10 GB of file storage | 符合个人 Education Plan 资格。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/e28e2c64e5f1811116a2) |
+| 9 | 30 天页面编辑历史 | Notion 教育计划 | 30 days | 高校学生或教师；需使用学校邮箱，且学校须获认可。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/e407ddfedd91aed88f77) |
+| 10 | Figma Sites 发布 | Figma 教育计划 | one Site file | eligible Education user | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/4bde1095d98960cdbd01) |
+| 11 | Site 发布 | Figma 教育计划 | one Site file | 符合条件的 Education 用户；仅限自己创建的 Site 文件 | 能领 | 2026-11-30 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/ad830db356053dd494b1) |
+| 12 | AI credits | Figma 教育计划 | 官方未写 | Education users | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/0f54bfd6ff56509a1e80) |
+| 13 | Professional plan | Figma 教育计划 | 官方未写 | 通过教育身份验证；高等教育需完成 SheerID 验证，bootcamp 学生由管理员代为验证 | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/9f92eeb6e13163b90c68) |
+| 14 | Enterprise plan | Figma 教育计划 | 官方未写 | K-12 students and educators；通过其学校或学区 | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/ce86d4f664a8e3204890) |
 
 ### 做图视频音频榜（共 21 条）
 
