@@ -2,6 +2,10 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-12
+
+- 当日无新增、无移除（核验日期和名次可能有变化）。
+
 ## 2026-12-11
 
 - 新增：Copilot Student AI Credits（GitHub Copilot 免费版、学生版，学生榜）[官方](https://docs.github.com/en/copilot/get-started/plans)
