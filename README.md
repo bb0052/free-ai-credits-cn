@@ -1,6 +1,6 @@
 # 免费 AI 额度与福利数据（每日核验）
 
-每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-12。
+每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-13。
 
 > 名次按「草莓盒」公开规则排序，不是官方排名；具体额度、门槛、截止时间一律以官方页面为准。
 
@@ -16,16 +16,16 @@
 - [额度重置时间线（Codex / Claude Code / Grok / Antigravity）](https://caomeihe.top/radar/)
 - [今日一盒存档](https://caomeihe.top/daily/)
 
-## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-12.json`）
+## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-13.json`）
 
-### 写代码榜（共 66 条）
+### 写代码榜（共 67 条）
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
-| 1 | OAuth认证免费额度 | 阿里云百炼 | 2000 次调用 | OAuth 认证 | 能领 | 2026-12-12 | [官方](https://help.aliyun.com/zh/model-studio/new-free-quota) · [详情](https://caomeihe.top/deals/065b47e9fdaf2b6ea367) |
-| 2 | Cloudflare Workers AI | Cloudflare | 每天 10,000 Neurons 免费，超出需升级付费计划 | 门槛：要 Cloudflare 账号 | 能领 | 2026-12-09 | [官方](https://developers.cloudflare.com/workers-ai/platform/pricing/) · [详情](https://caomeihe.top/deals/cloudflare-workers-ai) |
+| 1 | Cloudflare Workers AI | Cloudflare | 每天 10,000 Neurons 免费，超出需升级付费计划 | 门槛：要 Cloudflare 账号 | 能领 | 2026-12-13 | [官方](https://developers.cloudflare.com/workers-ai/platform/pricing/) · [详情](https://caomeihe.top/deals/cloudflare-workers-ai) |
+| 2 | OAuth认证免费额度 | 阿里云百炼 | 2000 次调用 | OAuth 认证 | 能领 | 2026-12-12 | [官方](https://help.aliyun.com/zh/model-studio/new-free-quota) · [详情](https://caomeihe.top/deals/065b47e9fdaf2b6ea367) |
 | 3 | 阿里云秒悟 Meoo（AI 做应用） | 阿里云秒悟 | 新用户注册送 5,000 积分，每日登录再送 2,000 积分 | 门槛：国内手机号或阿里云账号注册，不用外卡 | 能领 | 2026-11-30 | [官方](https://www.aliyun.com/benefit/scene/meoo) · [详情](https://caomeihe.top/deals/meoo-free) |
-| 4 | GitHub 学生开发者包（Copilot 学生版） | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-10 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
+| 4 | GitHub 学生开发者包（Copilot 学生版） | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-13 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
 | 5 | Claude 免费版 | Claude | 每 5 小时、每周各有一份有限用量，具体数字官方未写；能写代码、跑代码、做 Artifacts；想在终端里写代码，升 Pro 就能用 Claude Code | 门槛：登录就能用，免费版不用信用卡 | 能领 | 2026-12-10 | [官方](https://claude.com/pricing) · [详情](https://caomeihe.top/deals/claude-free) |
 | 6 | Codex（ChatGPT 免费版自带） | OpenAI | ChatGPT 免费版含有限的 Codex，适合小的写代码任务；具体次数官方未写，用量看后台 | 门槛：用 ChatGPT 账号登录；桌面端可能要求验证手机号 | 能领 | 2026-11-23 | [官方](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [详情](https://caomeihe.top/deals/codex-free) |
 | 7 | Gemini API 免费档（Google AI Studio） | Google | AI Studio 的 Gemini API 有免费档，部分模型输入输出都免费；每分钟、每天的次数在 AI Studio 里看，文档未写具体数字 | 门槛：要 Google 账号，在 AI Studio 建项目；部分项目要验证 | 能领 | 2026-11-23 | [官方](https://aistudio.google.com/docs/pricing) · [详情](https://caomeihe.top/deals/gemini-api-free) |
@@ -42,10 +42,10 @@
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
-| 1 | GitHub 学生开发者包 | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-10 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
+| 1 | GitHub 学生开发者包 | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-13 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
 | 2 | JetBrains 学生包 | JetBrains | 选一个 IDE 免费用（IDEA、PyCharm、WebStorm 等） | 单个 IDE 官方页写无需学生验证 | 能领 | 2026-11-22 | [官方](https://www.jetbrains.com/academy/student-pack/) · [详情](https://caomeihe.top/deals/jetbrains-student) |
-| 3 | Copilot Student AI Credits | GitHub Copilot 免费版、学生版 | an allowance of GitHub AI Credits | 经验证的学生 | 能领 | 2026-12-10 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/2d10dba8b870c640aa2d) |
-| 4 | GitHub Copilot 学生版 | GitHub Copilot 免费版、学生版 | An allowance of GitHub AI Credits | verified students | 能领 | 2026-12-01 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/e8873cd98a2cdf581fb0) |
+| 3 | Copilot Student AI Credits | GitHub Copilot 免费版、学生版 | an allowance of GitHub AI Credits | 经验证的学生 | 能领 | 2026-12-13 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/2d10dba8b870c640aa2d) |
+| 4 | GitHub Copilot 学生版 | GitHub Copilot 免费版、学生版 | An allowance of GitHub AI Credits | verified students | 能领 | 2026-12-13 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/e8873cd98a2cdf581fb0) |
 | 5 | Zed 学生计划 | Zed | 认证大学生 Pro 免费 12 个月，每月 10 美元模型额度，无限编辑预测 | 门槛：在读大学生、满 18 岁、GitHub 账号验证 | 能领 | 2026-11-22 | [官方](https://zed.dev/education) · [详情](https://caomeihe.top/deals/zed-student) |
 | 6 | Gemini 学生优惠 | Google | Google AI Pro 学生版免费 12 个月：Gemini 用量是免费版的 4 倍，另含 5TB 存储 | 门槛：美国高校在读、满 18 岁，用个人谷歌账号做学生认证；有地区限制；截止 2026-12-31 | 能领 | 2026-11-23 | [官方](https://gemini.google/students/) · [详情](https://caomeihe.top/deals/gemini-student) |
 | 7 | 个人工作区访客 | Notion 教育计划 | Up to 100 guests per workspace | 符合个人 Education Plan 资格。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/6c688670e2c81a79634b) |
@@ -67,15 +67,15 @@
 | 4 | 魔搭 API 推理（文生图、音频、视频模型） | 魔搭 | 按魔粒计：轻量 0.5、主流 1、旗舰 2 魔粒/次 | 门槛：绑定阿里云并实名，不用外卡 | 能领 | 2026-12-10 | [官方](https://modelscope.cn/docs/model-service/API-Inference/limits) · [详情](https://caomeihe.top/deals/modelscope) |
 | 5 | Runway 免费档 | Runway | 一次性 125 credits，不过期；按官方示例估算约 2 条 5 秒视频 | 截止 不过期 | 能领 | 2026-12-08 | [官方](https://runway.com/pricing) · [详情](https://caomeihe.top/deals/runway-free) |
 | 6 | LTX-2 19B 视频生成 | Krea | ~2 videos | 注册 | 能领 | 2026-12-10 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/cc2b755913098cd9f857) |
-| 7 | 每日计算单元 | Krea | 100 units | — | 能领 | 2026-12-10 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/6b3e22056e17971556b5) |
+| 7 | 每日计算单元 | Krea | 100 units | — | 能领 | 2026-12-13 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/6b3e22056e17971556b5) |
 | 8 | 图像模型访问 | Krea | Krea 3：~5 images/day；Krea 2 Large：5 images/day | 注册 | 能领 | 2026-12-10 | [官方](https://www.krea.ai/pricing) · [详情](https://caomeihe.top/deals/d3ea2daaa5c0275e2252) |
 | 9 | Comfy Cloud 免费工作流运行时 | Comfy Cloud | 每个工作流最多 10-minute | — | 能领 | 2026-12-08 | [官方](https://www.comfy.org/cloud/pricing) · [详情](https://caomeihe.top/deals/4f5ef6fe66a9e60f769b) |
 | 10 | MiniMax H3 参考图免费额度 | Luma | first 5 | — | 能领 | 2026-12-01 | [官方](https://lumalabs.ai/pricing) · [详情](https://caomeihe.top/deals/46ce7913ea2836217732) |
 | 11 | MiniMax H3 Max 参考图免费额度 | Luma | 2–4 | — | 能领 | 2026-12-01 | [官方](https://lumalabs.ai/pricing) · [详情](https://caomeihe.top/deals/72e564c232877e12a860) |
-| 12 | Free plan credits | ElevenLabs | 10k credits per month | — | 能领 | 2026-12-02 | [官方](https://elevenlabs.io/pricing) · [详情](https://caomeihe.top/deals/6cc335bf3f04dc491632) |
+| 12 | Free plan credits | ElevenLabs | 10k credits per month | — | 能领 | 2026-12-13 | [官方](https://elevenlabs.io/pricing) · [详情](https://caomeihe.top/deals/6cc335bf3f04dc491632) |
 | 13 | Comfy Cloud 免费档 | Comfy Cloud | 新用户 5 次免费运行（标准版云端），另有免费的 Comfy Agent credits | — | 能领 | 2026-12-10 | [官方](https://www.comfy.org/cloud/pricing) · [详情](https://caomeihe.top/deals/comfy-cloud-free) |
-| 14 | 登录赠送魔粒 | 魔搭 API-Inference | 200魔粒 | 使用魔粒需先完善个人信息（含邮箱验证）。 | 能领 | 2026-12-10 | [官方](https://modelscope.cn/docs/model-service/API-Inference/limits) · [详情](https://caomeihe.top/deals/3fec1932fc932ec6a7f6) |
-| 15 | Comfy Agent 免费额度 | Comfy Cloud | 官方未写 | 新用户 | 能领 | 2026-12-10 | [官方](https://www.comfy.org/cloud/pricing) · [详情](https://caomeihe.top/deals/b8bc8006f2eb6211fcd1) |
+| 14 | Startup Grants Program | ElevenLabs | 33M Characters | new product or startup | 能领 | 2026-12-13 | [官方](https://elevenlabs.io/pricing) · [详情](https://caomeihe.top/deals/18fe4c39c8561cfb6f28) |
+| 15 | 登录赠送魔粒 | 魔搭 API-Inference | 200魔粒 | 使用魔粒需先完善个人信息（含邮箱验证）。 | 能领 | 2026-12-10 | [官方](https://modelscope.cn/docs/model-service/API-Inference/limits) · [详情](https://caomeihe.top/deals/3fec1932fc932ec6a7f6) |
 
 ### 花钱值不值榜（共 14 条）
 
@@ -101,7 +101,7 @@
 - Codex：已记录 12 次，最近一次 2026-12-03（[原帖](https://x.com/thsottiaux/status/2128395632465576043)）
 - Claude Code：已记录 3 次，最近一次 2026-11-09（[原帖](https://x.com/bcherny/status/2119890820186976763)）
 - Grok：已记录 4 次，最近一次 2026-11-10（[原帖](https://x.com/bot/status/2119871982946971659)）
-- 反重力 Antigravity：已记录 2 次，最近一次 2026-12-01（[原帖](https://x.com/_mohansolo/status/2127648858826223888)）
+- 反重力 Antigravity：已记录 3 次，最近一次 2026-12-05（[原帖](https://x.com/_mohansolo/status/2129336314948681895)）
 
 完整时间线：[https://caomeihe.top/radar/](https://caomeihe.top/radar/)
 
