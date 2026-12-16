@@ -2,6 +2,10 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-15
+
+- 新增：Community support（Lovable，写代码榜）[官方](https://lovable.dev/pricing)
+
 ## 2026-12-14
 
 - 移出榜单：XingChenASR V3.2-Ultra 免费调用（硅基流动）
