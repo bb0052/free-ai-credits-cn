@@ -2,6 +2,13 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-16
+
+- 新增：Xing4.0-29B 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：Microsoft Azure 额度（GitHub 学生包，学生榜）[官方](https://education.github.com/pack)
+- 新增：HappyWan 免费视频（Pika，做图视频音频榜）[官方](https://pika.art/pricing)
+- 移出榜单：Xing4.1-Preview 免费调用（硅基流动）
+
 ## 2026-12-15
 
 - 新增：Community support（Lovable，写代码榜）[官方](https://lovable.dev/pricing)
