@@ -2,6 +2,11 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-18
+
+- 新增：Generative creative models（Runway，做图视频音频榜）[官方](https://runway.com/pricing)
+- 新增：Kling Image 4.0 免费使用（Pika，做图视频音频榜）[官方](https://pika.art/pricing)
+
 ## 2026-12-17
 
 - 当日无新增、无移除（核验日期和名次可能有变化）。
