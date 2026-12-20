@@ -2,6 +2,13 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-19
+
+- 新增：CodeBuddy Auto模型调度（腾讯云代码助手 CodeBuddy（及 WorkBuddy），写代码榜）[官方](https://www.codebuddy.cn/pricing)
+- 新增：Hy4 preview免费体验（腾讯云代码助手 CodeBuddy（及 WorkBuddy），写代码榜）[官方](https://www.codebuddy.cn/pricing)
+- 新增：CodeBuddy云服务资源点（腾讯云代码助手 CodeBuddy（及 WorkBuddy），花钱值不值榜）[官方](https://www.codebuddy.cn/pricing)
+- 移出榜单：Qoder Pro 试用（Qoder / Qoder CN（原通义灵码））
+
 ## 2026-12-18
 
 - 新增：Generative creative models（Runway，做图视频音频榜）[官方](https://runway.com/pricing)
