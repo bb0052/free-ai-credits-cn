@@ -2,6 +2,10 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-20
+
+- 当日无新增、无移除（核验日期和名次可能有变化）。
+
 ## 2026-12-19
 
 - 新增：CodeBuddy Auto模型调度（腾讯云代码助手 CodeBuddy（及 WorkBuddy），写代码榜）[官方](https://www.codebuddy.cn/pricing)
