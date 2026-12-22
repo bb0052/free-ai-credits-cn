@@ -1,6 +1,6 @@
 # 免费 AI 额度与福利数据（每日核验）
 
-每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-20。
+每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-21。
 
 > 名次按「草莓盒」公开规则排序，不是官方排名；具体额度、门槛、截止时间一律以官方页面为准。
 
@@ -16,7 +16,7 @@
 - [额度重置时间线（Codex / Claude Code / Grok / Antigravity）](https://caomeihe.top/radar/)
 - [今日一盒存档](https://caomeihe.top/daily/)
 
-## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-20.json`）
+## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-21.json`）
 
 ### 写代码榜（共 69 条）
 
@@ -58,7 +58,7 @@
 | 14 | Professional plan | Figma 教育计划 | 官方未写 | 通过教育身份验证；高等教育需完成 SheerID 验证，bootcamp 学生由管理员代为验证 | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/9f92eeb6e13163b90c68) |
 | 15 | Enterprise plan | Figma 教育计划 | 官方未写 | K-12 students and educators；通过其学校或学区 | 能领 | 2026-12-08 | [官方](https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education) · [详情](https://caomeihe.top/deals/ce86d4f664a8e3204890) |
 
-### 做图视频音频榜（共 24 条）
+### 做图视频音频榜（共 22 条）
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
