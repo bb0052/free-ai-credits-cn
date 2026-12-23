@@ -2,6 +2,11 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-22
+
+- 新增：Comfy Cloud 免费模型访问（Comfy Cloud，做图视频音频榜）[官方](https://www.comfy.org/cloud/pricing)
+- 新增：Kling 4.5 Preview、Seedance 2.6 免费生成（Krea，做图视频音频榜）[官方](https://www.krea.ai/pricing)
+
 ## 2026-12-21
 
 - 移出榜单：Kling Image 4.0 免费使用（Pika）
