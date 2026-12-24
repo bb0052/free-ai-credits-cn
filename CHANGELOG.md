@@ -2,6 +2,12 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-23
+
+- 新增：$200 Cloud credit（Windsurf / Devin（官方已并入同一定价页），写代码榜）[官方](https://devin.ai/pricing)
+- 新增：Access to Devin Bots（Windsurf / Devin（官方已并入同一定价页），写代码榜）[官方](https://devin.ai/pricing)
+- 移出榜单：Gemini 学生优惠（Google）
+
 ## 2026-12-22
 
 - 新增：Comfy Cloud 免费模型访问（Comfy Cloud，做图视频音频榜）[官方](https://www.comfy.org/cloud/pricing)
