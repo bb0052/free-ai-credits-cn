@@ -2,6 +2,11 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-24
+
+- 新增：Xojo Pro 许可（GitHub 学生包，学生榜）[官方](https://education.github.com/pack)
+- 新增：12 Months free（ElevenLabs，做图视频音频榜）[官方](https://elevenlabs.io/pricing)
+
 ## 2026-12-23
 
 - 新增：$200 Cloud credit（Windsurf / Devin（官方已并入同一定价页），写代码榜）[官方](https://devin.ai/pricing)
