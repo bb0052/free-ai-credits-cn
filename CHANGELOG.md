@@ -2,6 +2,12 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-25
+
+- 新增：Kolors 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：SenseVoiceSmall 免费调用（硅基流动，写代码榜）[官方](https://www.siliconflow.cn/pricing)
+- 新增：Kling 4.5 Preview 免费生成（Krea，做图视频音频榜）[官方](https://www.krea.ai/pricing)
+
 ## 2026-12-24
 
 - 新增：Xojo Pro 许可（GitHub 学生包，学生榜）[官方](https://education.github.com/pack)
