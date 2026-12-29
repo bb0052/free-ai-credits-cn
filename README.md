@@ -1,6 +1,6 @@
 # 免费 AI 额度与福利数据（每日核验）
 
-每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-27。
+每天核验一次的免费 AI 额度、学生福利、做图视频音频福利，以及 Codex / Claude Code 等额度重置记录。数据整理自各家官方页面，**每一条都带官方链接和核验日期**，最后更新 2026-12-28。
 
 > 名次按「草莓盒」公开规则排序，不是官方排名；具体额度、门槛、截止时间一律以官方页面为准。
 
@@ -16,7 +16,7 @@
 - [额度重置时间线（Codex / Claude Code / Grok / Antigravity）](https://caomeihe.top/radar/)
 - [今日一盒存档](https://caomeihe.top/daily/)
 
-## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-27.json`）
+## 今日四榜（前 15 条，完整数据见 `data/daily-2026-12-28.json`）
 
 ### 写代码榜（共 74 条）
 
@@ -25,7 +25,7 @@
 | 1 | Cloudflare Workers AI | Cloudflare | 每天 10,000 Neurons 免费，超出需升级付费计划 | 门槛：要 Cloudflare 账号 | 能领 | 2026-12-23 | [官方](https://developers.cloudflare.com/workers-ai/platform/pricing/) · [详情](https://caomeihe.top/deals/cloudflare-workers-ai) |
 | 2 | OAuth认证免费额度 | 阿里云百炼 | 2000 次调用 | OAuth 认证 | 能领 | 2026-12-22 | [官方](https://help.aliyun.com/zh/model-studio/new-free-quota) · [详情](https://caomeihe.top/deals/065b47e9fdaf2b6ea367) |
 | 3 | 阿里云秒悟 Meoo（AI 做应用） | 阿里云秒悟 | 新用户注册送 5,000 积分，每日登录再送 2,000 积分 | 门槛：国内手机号或阿里云账号注册，不用外卡 | 能领 | 2026-11-30 | [官方](https://www.aliyun.com/benefit/scene/meoo) · [详情](https://caomeihe.top/deals/meoo-free) |
-| 4 | GitHub 学生开发者包（Copilot 学生版） | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-27 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
+| 4 | GitHub 学生开发者包（Copilot 学生版） | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-28 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
 | 5 | Claude 免费版 | Claude | 每 5 小时、每周各有一份有限用量，具体数字官方未写；能写代码、跑代码、做 Artifacts；想在终端里写代码，升 Pro 就能用 Claude Code | 门槛：登录就能用，免费版不用信用卡 | 能领 | 2026-12-22 | [官方](https://claude.com/pricing) · [详情](https://caomeihe.top/deals/claude-free) |
 | 6 | DeepSeek 网页版和 App | DeepSeek | 网页版和 App 登录就能用，能深度思考、联网搜索、读文件、写代码；官方页面没有列收费档，次数上限官方未写 | 门槛：注册账号，登录就能用 | 能领 | 2026-12-14 | [官方](https://www.deepseek.com/) · [详情](https://caomeihe.top/deals/deepseek-chat) |
 | 7 | Codex（ChatGPT 免费版自带） | OpenAI | ChatGPT 免费版含有限的 Codex，适合小的写代码任务；具体次数官方未写，用量看后台 | 门槛：用 ChatGPT 账号登录；桌面端可能要求验证手机号 | 能领 | 2026-11-23 | [官方](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [详情](https://caomeihe.top/deals/codex-free) |
@@ -42,13 +42,13 @@
 
 | 名次 | 福利 | 平台 | 额度 | 门槛 / 截止 | 状态 | 核验日 | 链接 |
 |---|---|---|---|---|---|---|---|
-| 1 | GitHub 学生开发者包 | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-27 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
+| 1 | GitHub 学生开发者包 | GitHub Education | 认证学生 Copilot 学生版免费，另含 Codespaces 等；只能自动选模型 | 门槛：需学生认证，新注册是否开放以官方为准 | 能领 | 2026-12-28 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/github-student-pack) |
 | 2 | JetBrains 学生包 | JetBrains | 选一个 IDE 免费用（IDEA、PyCharm、WebStorm 等） | 单个 IDE 官方页写无需学生验证 | 能领 | 2026-11-22 | [官方](https://www.jetbrains.com/academy/student-pack/) · [详情](https://caomeihe.top/deals/jetbrains-student) |
-| 3 | Microsoft Azure 额度 | GitHub 学生包 | 25+ Microsoft Azure cloud services | 学生 aged 18+ | 能领 | 2026-12-27 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/01e9a80c55ca980812df) |
-| 4 | GitHub Copilot 学生版 | GitHub Copilot 免费版、学生版 | An allowance of GitHub AI Credits | verified students | 能领 | 2026-12-23 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/e8873cd98a2cdf581fb0) |
-| 5 | Copilot Student AI Credits | GitHub Copilot 免费版、学生版 | an allowance of GitHub AI Credits | 经验证的学生 | 能领 | 2026-12-18 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/2d10dba8b870c640aa2d) |
-| 6 | Zed 学生计划 | Zed | 认证大学生 Pro 免费 12 个月，每月 10 美元模型额度，无限编辑预测 | 门槛：在读大学生、满 18 岁、GitHub 账号验证 | 能领 | 2026-11-22 | [官方](https://zed.dev/education) · [详情](https://caomeihe.top/deals/zed-student) |
-| 7 | Xojo Pro 许可 | GitHub 学生包 | 官方未写 | 学生身份 | 能领 | 2026-12-27 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/0a701680d51bc6523f79) |
+| 3 | GitHub Copilot 学生版 | GitHub Copilot 免费版、学生版 | An allowance of GitHub AI Credits | verified students | 能领 | 2026-12-23 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/e8873cd98a2cdf581fb0) |
+| 4 | Copilot Student AI Credits | GitHub Copilot 免费版、学生版 | an allowance of GitHub AI Credits | 经验证的学生 | 能领 | 2026-12-18 | [官方](https://docs.github.com/en/copilot/get-started/plans) · [详情](https://caomeihe.top/deals/2d10dba8b870c640aa2d) |
+| 5 | Zed 学生计划 | Zed | 认证大学生 Pro 免费 12 个月，每月 10 美元模型额度，无限编辑预测 | 门槛：在读大学生、满 18 岁、GitHub 账号验证 | 能领 | 2026-11-22 | [官方](https://zed.dev/education) · [详情](https://caomeihe.top/deals/zed-student) |
+| 6 | Microsoft Azure 额度 | GitHub 学生包 | $100 Azure credit | 学生年满 18 岁 | 能领 | 2026-12-28 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/01e9a80c55ca980812df) |
+| 7 | Xojo Pro 许可 | GitHub 学生包 | 官方未写 | 学生身份 | 能领 | 2026-12-28 | [官方](https://education.github.com/pack) · [详情](https://caomeihe.top/deals/0a701680d51bc6523f79) |
 | 8 | 个人工作区访客 | Notion 教育计划 | Up to 100 guests per workspace | 符合个人 Education Plan 资格。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/6c688670e2c81a79634b) |
 | 9 | 个人工作区文件存储 | Notion 教育计划 | 10 GB of file storage | 符合个人 Education Plan 资格。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/e28e2c64e5f1811116a2) |
 | 10 | 30 天页面编辑历史 | Notion 教育计划 | 30 days | 高校学生或教师；需使用学校邮箱，且学校须获认可。 | 能领 | 2026-12-02 | [官方](https://www.notion.com/help/notion-for-education) · [详情](https://caomeihe.top/deals/e407ddfedd91aed88f77) |
@@ -100,10 +100,10 @@
 
 ## 额度重置记录
 
-- Codex：已记录 12 次，最近一次 2026-12-03（[原帖](https://x.com/thsottiaux/status/2128395632465576043)）
+- Codex：已记录 13 次，最近一次 2026-12-28（[原帖](https://x.com/thsottiaux/status/2137685978311720999)）
 - Claude Code：已记录 3 次，最近一次 2026-11-09（[原帖](https://x.com/bcherny/status/2119890820186976763)）
 - Grok：已记录 5 次，最近一次 2026-12-22（[原帖](https://x.com/bot/status/2135511441415491678)）
-- 反重力 Antigravity：已记录 3 次，最近一次 2026-12-05（[原帖](https://x.com/_mohansolo/status/2129336314948681895)）
+- 反重力 Antigravity：已记录 4 次，最近一次 2026-12-28（[原帖](https://x.com/_mohansolo/status/2137657618319728735)）
 
 完整时间线：[https://caomeihe.top/radar/](https://caomeihe.top/radar/)
 
