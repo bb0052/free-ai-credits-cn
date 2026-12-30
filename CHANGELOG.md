@@ -2,6 +2,12 @@
 
 每天一段：新增、移除的福利条目。
 
+## 2026-12-29
+
+- 新增：LoRA 训练（Krea，做图视频音频榜）[官方](https://www.krea.ai/pricing)
+- 新增：3D 与 lipsync 模型访问（Krea，做图视频音频榜）[官方](https://www.krea.ai/pricing)
+- 新增：图像放大（Krea，做图视频音频榜）[官方](https://www.krea.ai/pricing)
+
 ## 2026-12-28
 
 - 当日无新增、无移除（核验日期和名次可能有变化）。
